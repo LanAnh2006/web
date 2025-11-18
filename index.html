@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YELLOWKITCHEN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+    <header class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+      <div class="container-fluid d-flex justify-content-between align-items-center px-5">
+        <a class="navbar-brand" href="#">
+          <span>yellow</span>kitchen
+        </a>
+        <div class="d-flex align-items-center gap-4">
+          <a href="#" class="text-secondary text-decoration-none">
+            <i class="bi bi-person me-1"></i> Log in
+          </a>
+          <a href="#" class="text-secondary text-decoration-none">
+            <i class="bi bi-cart me-1"></i> <span id="cart-count">0</span>
+          </a>
+          <button class="btn btn-light border-0 rounded-circle shadow menu-btn">
+            <i class="bi bi-list fs-4"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Your Food court<br />at home</h1>
+        <div class="order-options">
+          <div class="option">
+            <span class="main">Delivery</span>
+            <span class="sub">Order in</span>
+          </div>
+          <div class="option">
+            <span class="main">Takeout</span>
+            <span class="sub">Grab and go</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./images/salad.png" alt="Salad bowl" class="salad" />
+        <img src="./images/onion.png" alt="Leaf" class="leaf" />
+        <p class="caption">Fresh salad, Il Pasifigo</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <p><strong>Delivery in all Paris</strong><br />in less than 30 minutes</p>
+      </div>
+      <div class="feature">
+        <p><strong>Free delivery</strong><br />from 29 euros</p>
+      </div>
+      <div class="feature">
+        <p><strong>Only fresh</strong><br />and French products</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="restaurants">
+        <div class="restaurants-header">
+          <h2>Restaurants</h2>
+          <a href="#" class="show-all">show all</a>
+        </div>
+        <div class="restaurants-scroll-container">
+          <button class="scroll-arrow left-arrow" aria-label="Scroll left">
+            <i class="bi bi-arrow-left-short"></i>
+          </button>
+          <div class="restaurant-list">       
+            <div class="restaurant-card">
+              <img src="./images/img1.png" alt="Burger D'lice food" class="food-image">                 
+              <p class="restaurant-name">BBURGER D'LICE<br>AMERICAN FOODING</p>
+            </div>
+            <div class="restaurant-card">
+              <img src="./images/img2.png" alt="Il Pastificio food" class="food-image">                 
+              <p class="restaurant-name">IL PASTIFICIO<br>CUCINA ITALIANA</p>
+            </div>
+            <div class="restaurant-card">
+              <img src="./images/img3.png" alt="Believe food" class="food-image">    
+              <p class="restaurant-name">BBELIEVE<br>RESTAURANT VEGGIE</p>
+            </div>
+            <div class="restaurant-card">
+              <img src="./images/img4.png" alt="Vietnamese Bô food" class="food-image">                  
+              <p class="restaurant-name">VIETNAMESE<br>BÒ<br>URBAN FOOD</p>
+            </div>
+          </div>
+          <button class="scroll-arrow right-arrow" aria-label="Scroll right">
+            <i class="bi bi-arrow-right-short"></i>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <section class="nearest-restaurants">
+      <div class="nearest-container"> 
+        <div class="nearest-text">
+          <h2>Your nearest restaurants</h2>
+          <p>Each kitchen works with its own delivery area<br>to deliver food to you as soon as possible</p>
+        </div>
+        <div class="nearest-form">
+          <form id="address-form" class="new-form-layout">
+            <div class="input-wrapper">
+              <i class="bi bi-geo-alt-fill"></i>
+              <input type="text" id="delivery-address" placeholder="Enter delivery address">
+            </div> 
+            <button type="submit" class="send-button">send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="specialities">
+      <div class="specialities-header">
+        <h2>Specialities</h2>
+        <a href="#" class="show-all-grey">show all</a>
+      </div>
+      <div class="specialities-scroll-container">
+        <button class="spec-scroll-arrow spec-left-arrow" aria-label="Scroll left">
+          <i class="bi bi-arrow-left-short"></i>
+        </button>
+        <div class="speciality-list">
+          <a href="#" class="speciality-card">
+            <img src="./images/bakery.png" alt="Bagel">
+            <p>Bagel</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/burger.png" alt="Burger">
+            <p>Burger</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/roasted-chicken.png" alt="Chicken">
+            <p>Chicken</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/fish.png" alt="Fish">
+            <p>Fish</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/fried-fish.png" alt="Fish Chips">
+            <p>Fish Chips</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/salad1.png" alt="Salads">
+            <p>Salads</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/food.png" alt="Pizza">
+            <p>Pizza</p>
+          </a>
+          <a href="#" class="speciality-card">
+            <img src="./images/farfalle.png" alt="Pasta">
+            <p>Pasta</p>
+          </a>
+        </div>
+        <button class="spec-scroll-arrow spec-right-arrow" aria-label="Scroll right">
+          <i class="bi bi-arrow-right-short"></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="how-it-works">
+      <div class="how-it-works-container">
+        <div class="step-item">
+          <div class="step-circle">
+            <span>1</span>
+          </div>
+          <p class="step-title">kitchen</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">
+            <span>11</span>
+          </div>
+          <p class="step-title">specialties</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">
+            <span>11</span>
+          </div>
+          <p class="step-title">restaurants</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">
+            <span>1</span>
+          </div>
+          <p class="step-title">transport costs</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-map-only">
+      <div class="footer-map-container">
+        <img src="./images/map1.png" alt="Delivery map of Paris">
+      </div>
+    </footer>
+
+    <section class="instagram-feed">
+      <div class="instagram-container">       
+        <h2 class="instagram-title">
+          #YellowKitchens <span class="in-instagram">in instagram</span>
+        </h2>
+        <div class="instagram-grid">           
+          <a href="#" class="insta-post">
+            <img src="./images/1.png" alt="Instagram post 1">
+          </a>
+          <a href="#" class="insta-post">
+            <img src="./images/2.png" alt="Instagram post 2">
+          </a>
+          <a href="#" class="insta-post">
+            <img src="./images/3.png" alt="Instagram post 3">
+          </a>
+          <a href="#" class="insta-post">
+            <img src="./images/4.png" alt="Instagram post 4">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-full">
+      <div class="footer-container">        
+        <div class="footer-col-left">
+          <div class="footer-logo-text">
+            <span class="logo-highlight">yellow</span>kitchen
+          </div>
+          <div class="app-buttons">
+            <a href="#"><img src="./images/01.png" alt="Download on the App Store"></a>
+            <a href="#"><img src="./images/02.png" alt="Get it on Google Play"></a>
+          </div>
+          </div>
+          <div class="footer-col-right">            
+            <div class="footer-column">
+              <h4>About us</h4>
+              <ul>
+                <li><a href="#">Concept</a></li>
+                <li><a href="#">Franchise</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">Restaurant signup</a></li>
+                <li><a href="#">For Investors</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Get help</h4>
+              <ul>
+                <li><a href="#">Read FAQs</a></li>
+                <li><a href="#">Restaurants</a></li>
+                <li><a href="#">Specialities</a></li>
+                <li><a href="#">Sign up to deliver</a></li>
+                <li><a href="#">English</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Contact us</h4>
+              <ul>
+                <li><a href="#">Yellow Kitchen Paris 11</a></li>
+                <li><a href="#">69 avenue de la Republique 75011 Paris</a></li>
+                <li><a href="#">0800 111 126</a></li>
+                <li><a href="#">contact@yellowkitchens.com</a></li>
+              </ul>
+            </div>
+          </div> 
+        </div> 
+        <div class="footer-bottom">
+          <div class="footer-bottom-container">           
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.3337 3H6.66699C4.64415 3 3.00033 4.64382 3.00033 6.66667V17.3333C3.00033 19.3562 4.64415 21 6.66699 21H17.3337C19.3565 21 21.0003 19.3562 21.0003 17.3333V6.66667C21.0003 4.64382 19.3565 3 17.3337 3ZM19.667 17.3333C19.667 18.6143 18.6146 19.6667 17.3337 19.6667H6.66699C5.38602 19.6667 4.33366 18.6143 4.33366 17.3333V6.66667C4.33366 5.3857 5.38602 4.33333 6.66699 4.33333H17.3337C18.6146 4.33333 19.667 5.3857 19.667 6.66667V17.3333Z" fill="white"/><path d="M12.0003 7.66666C9.60894 7.66666 7.66699 9.60861 7.66699 12C7.66699 14.3914 9.60894 16.3333 12.0003 16.3333C14.3917 16.3333 16.3337 14.3914 16.3337 12C16.3337 9.60861 14.3917 7.66666 12.0003 7.66666ZM12.0003 15C10.3435 15 9.00033 13.6569 9.00033 12C9.00033 10.3431 10.3435 9 12.0003 9C13.6571 9 15.0003 10.3431 15.0003 12C15.0003 13.6569 13.6571 15 12.0003 15Z" fill="white"/><path d="M17.0003 7.83331C17.4606 7.83331 17.8337 7.46023 17.8337 6.99998C17.8337 6.53973 17.4606 6.16666 17.0003 6.16666C16.5401 6.16666 16.167 6.53973 16.167 6.99998C16.167 7.46023 16.5401 7.83331 17.0003 7.83331Z" fill="white"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.46 6.027C21.72 6.347 20.94 6.567 20.13 6.677C20.96 6.167 21.62 5.377 21.91 4.457C21.13 4.917 20.28 5.257 19.39 5.467C18.65 4.697 17.61 4.197 16.48 4.197C14.32 4.197 12.56 5.967 12.56 8.127C12.56 8.427 12.59 8.717 12.65 8.997C9.28 8.827 6.3 7.247 4.28 4.817C3.93 5.417 3.73 6.117 3.73 6.877C3.73 8.277 4.45 9.517 5.59 10.227C4.93 10.207 4.3 10.027 3.76 9.717V9.777C3.76 11.757 5.16 13.417 7.02 13.797C6.7 13.877 6.36 13.917 6.01 13.917C5.75 13.917 5.49 13.897 5.24 13.847C5.78 15.467 7.34 16.637 9.21 16.677C7.82 17.787 6.07 18.457 4.17 18.457C3.86 18.457 3.56 18.437 3.26 18.407C5.15 19.647 7.39 20.357 9.8 20.357C16.47 20.357 20.44 14.897 20.44 10.047C20.44 9.877 20.44 9.707 20.43 9.537C21.14 9.027 21.85 8.387 22.46 7.607C21.78 7.917 21.07 8.127 20.31 8.227C21.07 7.727 21.68 7.017 21.98 6.127L22.46 6.027Z" fill="white"/></svg>
+                </a>
+                <a href="#" aria-label="Facebook">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17 3H7C4.79086 3 3 4.79086 3 7V17C3 19.2091 4.79086 21 7 21H12V14H10V12H12V10.5C12 8.57 13.57 7 15.5 7H17V9H16C15.45 9 15 9.45 15 10V12H17L16.5 14H15V21H17C19.2091 21 21 19.2091 21 17V7C21 4.79086 19.2091 3 17 3Z" fill="white"/></svg>
+                </a>
+            </div>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2020 Yellow kitchen</p>
+            </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
